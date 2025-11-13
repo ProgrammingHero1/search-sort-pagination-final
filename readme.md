@@ -11,4 +11,15 @@ const handleSearch = (e) => {
 ```
 
 ### Advice - 01
+
 **Add a Loading State** to show the Loading on Page change
+
+### Advice - 02
+
+you can also use **Axios** to send the params in such a easy way
+
+```js
+const res = await axios.get("/apps", {
+  params: { limit, skip, sortField, sortOrder, search },
+});
+```
